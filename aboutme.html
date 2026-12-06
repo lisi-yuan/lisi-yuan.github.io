@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自我介绍</title>
+    <style>
+        * {margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body {background-color:#fff8ee;color:#333;line-height:1.8;}
+        header {background:#b82601;color:#fff;text-align:center;padding:30px 20px;}
+        .container {max-width:900px;margin:40px auto;padding:0 20px;}
+        .back {display:inline-block;text-decoration:none;color:#b82601;border:1px solid #b82601;padding:6px 14px;border-radius:8px;margin-bottom:20px;transition:0.2s;}
+        .back:hover{background:#b82601;color:white;}
+        .card {background:#fff;border-radius:16px;box-shadow:0 3px 15px rgba(184,38,1,0.15);padding:30px;display:flex;gap:30px;flex-wrap:wrap;align-items:center;
+            animation: fadeIn 0.8s ease;
+        }
+        @keyframes fadeIn {
+            from{opacity:0;transform:translateY(15px);}
+            to{opacity:1;transform:translateY(0);}
+        }
+        .avatar img {width:280px;border-radius:12px;transition:0.3s;}
+        .avatar img:hover{transform:scale(1.03);}
+        .text h2 {color:#b82601;margin-bottom:16px;}
+        footer {text-align:center;padding:20px;color:#666;margin-top:40px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>自我介绍</h1>
+    </header>
+    <div class="container">
+        <a href="index.html" class="back">← 返回首页</a>
+        <div class="card">
+            <div class="avatar">
+                <img src="images/avatar.jpg" alt="我的形象">
+            </div>
+            <div class="text">
+                <h2>你好，我是李思媛</h2>
+                <p>籍贯：陕西宝鸡陇县</p>
+                <p>学院与专业：计算机科学与技术学院，计算机科学与技术，2026级本科生</p>
+                <p>兴趣爱好：羽毛球</p>
+                <p>特长：拉丁舞</p>
+                <p>我来自陕西，这片厚重又温柔的土地养育了我。希望通过这个网页，带你走进我的家乡陕西。</p>
+            </div>
+        </div>
+    </div>
+    <footer>© 2026 计算机基础课程设计 | 李思媛</footer>
+</body>
+</html>

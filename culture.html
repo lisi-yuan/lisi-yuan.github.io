@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陕西民俗文化</title>
+    <style>
+        * {margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body {background-color:#fff8ee;color:#333;line-height:1.8;}
+        header {background:#b82601;color:#fff;text-align:center;padding:30px 20px;}
+        .container {max-width:1000px;margin:40px auto;padding:0 20px;}
+        .back {display:inline-block;text-decoration:none;color:#b82601;border:1px solid #b82601;padding:6px 14px;border-radius:8px;margin-bottom:20px;transition:0.2s;}
+        .back:hover{background:#b82601;color:white;}
+        .culture-card {background:#fff;border-radius:16px;box-shadow:0 3px 15px rgba(184,38,1,0.15);padding:24px;margin-bottom:24px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;
+            animation: fadeIn 0.8s ease;
+        }
+        @keyframes fadeIn {
+            from{opacity:0;transform:translateY(15px);}
+            to{opacity:1;transform:translateY(0);}
+        }
+        .culture-card img {width:320px;border-radius:12px;transition:0.3s;}
+        .culture-card img:hover{transform:scale(1.02);}
+        .text h3 {color:#b82601;margin-bottom:8px;font-size:20px;}
+        footer {text-align:center;padding:20px;color:#666;margin-top:40px;}
+        @media (max-width:768px){.culture-card{flex-direction:column;}.culture-card img{width:100%;}}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>陕西民俗文化</h1>
+    </header>
+    <div class="container">
+        <a href="index.html" class="back">← 返回首页</a>
+        <div class="culture-card">
+            <img src="images/qinqiang.jpg" alt="秦腔">
+            <div class="text">
+                <h3>秦腔</h3>
+                <p>秦腔是陕西地方戏曲，梆子腔鼻祖，唱腔高亢苍凉，慷慨激昂，吼出黄土高原的豪迈，是国家级非物质文化遗产。</p>
+            </div>
+        </div>
+        <div class="culture-card">
+            <img src="images/shehuo.jpg" alt="陇州社火">
+            <div class="text">
+                <h3>陇州社火</h3>
+                <p>我的家乡陇县的特色民俗，历史悠久，脸谱夸张艳丽，巡游热闹盛大，是陇县春节最重要的民俗活动。</p>
+            </div>
+        </div>
+        <div class="culture-card">
+            <img src="images/ansaiyaogu.jpg" alt="安塞腰鼓">
+            <div class="text">
+                <h3>安塞腰鼓</h3>
+                <p>陕北经典民俗，鼓声震天，舞者奔腾跳跃，奔放有力，充满黄土高原蓬勃旺盛的生命力。</p>
+            </div>
+        </div>
+        <div class="culture-card">
+            <img src="images/pingfanshijie.jpg" alt="平凡的世界">
+            <div class="text">
+                <h3>《平凡的世界》与陕北民风</h3>
+                <p>路遥的《平凡的世界》故事背景就在陕西陕北，书中描绘了黄土高原普通人淳朴坚韧、吃苦耐劳的乡土民风，让陕西黄土文化被全国熟知。</p>
+            </div>
+        </div>
+    </div>
+    <footer>© 2026 计算机基础课程设计 | 李思媛</footer>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陕西美食</title>
+    <style>
+        * {margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body {background-color:#fff8ee;color:#333;line-height:1.8;}
+        header {background:#b82601;color:#fff;text-align:center;padding:30px 20px;}
+        .container {max-width:1000px;margin:40px auto;padding:0 20px;}
+        .back {display:inline-block;text-decoration:none;color:#b82601;border:1px solid #b82601;padding:6px 14px;border-radius:8px;margin-bottom:20px;transition:0.2s;}
+        .back:hover{background:#b82601;color:white;}
+        .video-box {background:#fff;border-radius:16px;padding:20px;box-shadow:0 3px 15px rgba(184,38,1,0.15);margin-bottom:30px;
+            animation: fadeIn 0.7s ease;
+        }
+        @keyframes fadeIn {
+            from{opacity:0;transform:translateY(15px);}
+            to{opacity:1;transform:translateY(0);}
+        }
+        video {width:100%;border-radius:10px;border:none;}
+        h2 {color:#b82601;margin-bottom:16px;}
+        .food-grid {display:grid;grid-template-columns: repeat(auto-fit, minmax(280px,1fr));gap:24px;}
+        .food-card {background:#fff;border-radius:16px;padding:20px;box-shadow:0 3px 15px rgba(184,38,1,0.15);transition:0.3s;}
+        .food-card:hover{transform:translateY(-6px);}
+        .food-card img {width:100%;height:200px;object-fit:cover;border-radius:10px;margin-bottom:12px;}
+        footer {text-align:center;padding:20px;color:#666;margin-top:40px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>陕西特色美食</h1>
+    </header>
+    <div class="container">
+        <a href="index.html" class="back">← 返回首页</a>
+        <div class="video-box">
+            <h2>美食介绍视频</h2>
+            <!-- 视频文件：shaanxi-home文件夹下，命名 shanxi-food.mp4 -->
+            <video src="shanxi-food.mp4" controls preload="metadata">
+                你的浏览器不支持视频播放
+            </video>
+        </div>
+        <h2>✨ 经典陕西美食</h2>
+        <div class="food-grid">
+            <div class="food-card">
+                <img src="images/roujiamo.jpg" alt="肉夹馍">
+                <h3>肉夹馍</h3>
+                <p>白吉馍外酥里软，腊汁肉炖得酥烂入味，是陕西名片美食。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/yangroupomo.jpg" alt="羊肉泡馍">
+                <h3>羊肉泡馍</h3>
+                <p>亲手掰馍，配上粉丝、羊肉，浓汤醇厚，关中经典。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/biangbiang.jpg" alt="biangbiang面">
+                <h3>biangbiang面</h3>
+                <p>宽如腰带的面条，油泼辣子一泼，香气十足。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/youpomian.jpg" alt="油泼面">
+                <h3>油泼面</h3>
+                <p>热油激香辣椒，简单粗暴，香辣过瘾，关中家常美味。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/saozimian.jpg" alt="臊子面">
+                <h3>臊子面</h3>
+                <p>汤酸辣鲜香，面条细长，陕北、宝鸡地区广为流传。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/daoxiaomian.jpg" alt="刀削面">
+                <h3>刀削面</h3>
+                <p>面条宽厚劲道，卤汁浓郁，陕西北部很受欢迎。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/gungunmian.jpg" alt="棍棍面">
+                <h3>棍棍面</h3>
+                <p>手工搓制圆面条，筋道扎实，拌辣子吃味道绝佳。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/mianpi.jpg" alt="面皮">
+                <h3>面皮</h3>
+                <p>筋道爽滑，搭配辣子醋水，清爽开胃，夏日必备。</p>
+            </div>
+            <div class="food-card">
+                <img src="images/zenggao.jpg" alt="甑糕">
+                <h3>甑糕</h3>
+                <p>糯米、红枣、蜜枣蒸制而成，香甜软糯，早餐佳品。</p>
+            </div>
+        </div>
+    </div>
+    <footer>© 2026 计算机基础课程设计 | 李思媛</footer>
+</body>
+</html>
